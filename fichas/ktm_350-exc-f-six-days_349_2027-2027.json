@@ -1,0 +1,31 @@
+{
+  "marca": "KTM",
+  "modelo": "350 EXC-F SIX DAYS",
+  "cilindraje_cc": 349,
+  "anio_desde": 2027,
+  "anio_hasta": 2027,
+  "anio_origen": "fuente",
+  "ficha_tecnica": {
+    "cilindraje": {
+      "texto_original": "349.7 cm³",
+      "fuente": "https://www.autocolombiana.com.co/ktm-350-exc-f-six-days-2027/p",
+      "capturado": "2027-01-01",
+      "valor_normalizado": "349 cc"
+    },
+    "potencia_maxima": {
+      "texto_original": "51 HP",
+      "fuente": "https://www.autocolombiana.com.co/ktm-350-exc-f-six-days-2027/p",
+      "capturado": "2027-01-01"
+    },
+    "torque_maximo": {
+      "texto_original": "37 Nm @ 9,500 rpm",
+      "fuente": "https://www.autocolombiana.com.co/ktm-350-exc-f-six-days-2027/p",
+      "capturado": "2027-01-01"
+    }
+  },
+  "url_manual": null,
+  "verificacion": {
+    "metodo": "extraccion determinista v1",
+    "fecha": "2027-01-01"
+  }
+}

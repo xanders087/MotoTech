@@ -1,0 +1,267 @@
+{
+  "marca": "Bajaj",
+  "modelo": "Boxer CT100 KS Boxer Racing",
+  "cilindraje_cc": 102,
+  "anio_desde": 2026,
+  "anio_hasta": 2027,
+  "anio_origen": "deteccion",
+  "ficha_tecnica": {
+    "tipo_motor": {
+      "texto_original": "4 tiempos, Monocilíndrico, SOHC",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "cilindraje": {
+      "texto_original": "102 cc",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "torque_maximo": {
+      "texto_original": "8.24 N.m @ 5500 rpm",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "tipo_transmision": {
+      "texto_original": "4 Velocidades",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "alimentacion": {
+      "texto_original": "Carburador",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "arranque": {
+      "texto_original": "Pedal",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "suspension_delantera": {
+      "texto_original": "Hidráulica, Telescópica Vertical, 125 mm recorrido",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "freno_delantero": {
+      "texto_original": "Tambor 110 mm con CBS",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "llanta_delantera": {
+      "texto_original": "2.75-17, 41P Tubetype",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "suspension_trasera": {
+      "texto_original": "Brazo oscilante, Tecnología SNS de 5 posiciones",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "freno_trasero": {
+      "texto_original": "Tambor 110 mm con CBS",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "llanta_trasera": {
+      "texto_original": "3.00-17, 50P Tubetype",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "distancia_ejes": {
+      "texto_original": "1235 mm",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "peso": {
+      "texto_original": "109 Kg",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18"
+    },
+    "capacidad_tanque": {
+      "texto_original": "10,5 L",
+      "fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
+      "capturado": "2026-11-18",
+      "valor_normalizado": "10.5 L"
+    }
+  },
+  "url_manual": "https://grupouma.com/wp-content/uploads/sites/2/2022/06/MU-CT-100-KS-2022.pdf",
+  "verificacion": {
+    "metodo": "extraccion determinista v1",
+    "fecha": "2027-01-01"
+  },
+  "plan_mantenimiento": {
+    "fuente": {
+      "url": "https://grupouma.com/wp-content/uploads/sites/2/2022/06/MU-CT-100-KS-2022.pdf",
+      "sha256": "e887d34f9e288aa707f16b47010a20543c93c6150addcb403f27fc999d25d42b",
+      "pagina": 31,
+      "titulo": "Manual oficial Bajaj Boxer CT100 KS Boxer Racing"
+    },
+    "tareas": [
+      {
+        "componente": "Carburador / Ralenti",
+        "accion": "Revisar, Limpiar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Aceite",
+        "accion": "Cambiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Filtro de Aceite",
+        "accion": "Cambiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Filtro Tamiz (CEDAZO)",
+        "accion": "Limpiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Bujía",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Filtro de Aire",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Filtro de Combustible",
+        "accion": "Revisar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Ajuste Válvulas",
+        "accion": "Revisar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Cadena",
+        "accion": "Revisar, Limpiar, Lubricar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Respirador Motor",
+        "accion": "Limpiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Interruptor Freno",
+        "accion": "Revisar y Limpiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Holgura Acelerador / Embrague",
+        "accion": "Revisar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Holgura Pedal Freno",
+        "accion": "Revisar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Bandas de Frenos",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Cunas Dirección",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Bujes Soporte Motor",
+        "accion": "Revisar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Bujes Tijera",
+        "accion": "Revisar y Lubricar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Aceite Suspensión delantera",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Retenes Telescópicos",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Amortiguadores Caseros",
+        "accion": "Revisar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Compresión Motor",
+        "accion": "Revisar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Rodamientos Ruedas",
+        "accion": "Revisar, Lubricar y Cambiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Cauchos Porta Sprocket",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Ajuste Tornillos",
+        "accion": "Ajustar y Apretar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      }
+    ]
+  },
+  "datos_servicio": {
+    "viscosidad_aceite": {
+      "valor": "SAE 20W-50",
+      "pagina": 3
+    },
+    "presion_llanta_delantera": {
+      "valor": "25 psi",
+      "pagina": 11
+    },
+    "presion_llanta_trasera": {
+      "valor": "28 psi",
+      "pagina": 11
+    },
+    "holgura_cadena": {
+      "valor": "20-30 mm",
+      "pagina": 22
+    },
+    "capacidad_aceite": {
+      "valor": "1 L",
+      "pagina": 23
+    }
+  }
+}
