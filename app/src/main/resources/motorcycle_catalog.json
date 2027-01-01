@@ -3,298 +3,282 @@
     {
       "modelo": "PW50",
       "cilindraje": "49cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/pw50/14793/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/pw50/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TTR50",
       "cilindraje": "49cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/ttr50e/8374/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/ttr50e/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YZ65",
       "cilindraje": "65cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz65-2/6166/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz65/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YZ85LW",
       "cilindraje": "85cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz85lw/2565/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz85lw/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TTR110",
       "cilindraje": "110cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/ttr110e/2572/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/ttr110e/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CRYPTON FINN",
       "cilindraje": "114cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/t115finn/29453/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/t115finn/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "LIBERO",
-      "cilindraje": "124cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/libero125/2136/",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YZ125",
       "cilindraje": "125cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz125/2558/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz125/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "FAZER",
-      "cilindraje": "149cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/fz15s/2176/",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "FZ VERSIÓN 3.0",
       "cilindraje": "149cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/fz15v3/25294/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/fz15v3/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "XTZ150",
       "cilindraje": "149cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz150-abs/9869/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz150-abs/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
-      "modelo": "Aerox 155",
+      "modelo": "Aerox 155 Young, Smart, Yamaha",
       "cilindraje": "155cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/aerox-155/24621/",
-      "tiene_ficha": true,
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/aerox-155/",
+      "tiene_ficha": false,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MT15",
       "cilindraje": "155cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt152024/23334/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt152024/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
-      "modelo": "NMAX",
+      "modelo": "NMAX Innovacion, estilo vanguardista",
       "cilindraje": "155cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/gpd155a/15956/",
-      "tiene_ficha": true,
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/gpd155a/",
+      "tiene_ficha": false,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
-      "modelo": "R15v4",
+      "modelo": "R15",
       "cilindraje": "155cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzfr15v4/26805/",
-      "tiene_ficha": true,
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzfr15v4/",
+      "tiene_ficha": false,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "FZ25 ABS",
       "cilindraje": "249cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/fzn250a/9260/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/fzn250a/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "XTZ250",
       "cilindraje": "249cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz250a/2266/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz250a/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YZ250",
       "cilindraje": "249cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz250/2539/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz250/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YZ250X",
       "cilindraje": "249cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz250x/7527/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz250x/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "WR250F",
       "cilindraje": "250cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/wr250f/8380/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/wr250f/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YZ250F",
       "cilindraje": "250cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz250f/2527/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz250f/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Xmax 300",
       "cilindraje": "292cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xmax300/9603/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xmax300/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "R3",
       "cilindraje": "320cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzf-r3a/31939/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzf-r3a/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MT03",
       "cilindraje": "321cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt03a/2349/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt03a/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "WR450F",
       "cilindraje": "450cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/wr450f/8418/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/wr450f/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YZ450F",
       "cilindraje": "450cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz450f/25031/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yz450f/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Tmax",
       "cilindraje": "562cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/tmax/22567/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/tmax/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MT07",
       "cilindraje": "689cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt07a/8225/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt07a/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "R7",
       "cilindraje": "689cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzf-r7/31949/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzf-r7/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Ténéré 700",
       "cilindraje": "689cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz690/20500/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xtz690/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MT09",
       "cilindraje": "890cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a/2317/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MT09 SP",
       "cilindraje": "890cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a-sp/20329/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a-sp/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MT09 Y-AMT",
       "cilindraje": "890cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a-yamt/29615/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/mt09a-yamt/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
-      "modelo": "TRACER 9 GT",
+      "modelo": "TRACER 9 GT New Yamaha Tracer - shift your emotions.",
       "cilindraje": "890cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/tracer9-gt/7412/",
-      "tiene_ficha": true,
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/tracer9-gt/",
+      "tiene_ficha": false,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TRACER 9 GT Y-AMT",
       "cilindraje": "890cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/tracer9-gt-yamt/29242/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/tracer9-gt-yamt/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "XSR900",
       "cilindraje": "890cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xsr900/11127/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/xsr900/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YZFR9",
       "cilindraje": "890cc",
-      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzfr9/31694/",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzfr9/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "YC-Z 110",
@@ -313,6 +297,14 @@
       "visto_por_ultima_vez": "2026-11-17"
     },
     {
+      "modelo": "LIBERO",
+      "cilindraje": "124cc",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/libero125/2136/",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
+    },
+    {
       "modelo": "XTZ 125",
       "cilindraje": "124cc",
       "categoria": "Doble Propósito",
@@ -327,6 +319,14 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-17"
+    },
+    {
+      "modelo": "FAZER",
+      "cilindraje": "149cc",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/fz15s/2176/",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "FZ Version 2.0",
@@ -361,6 +361,14 @@
       "visto_por_ultima_vez": "2026-11-17"
     },
     {
+      "modelo": "Aerox 155",
+      "cilindraje": "155cc",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/aerox-155/24621/",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
+    },
+    {
       "modelo": "MT-15",
       "cilindraje": "155cc",
       "categoria": "Hyper Naked",
@@ -369,12 +377,28 @@
       "visto_por_ultima_vez": "2026-11-17"
     },
     {
+      "modelo": "NMAX",
+      "cilindraje": "155cc",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/gpd155a/15956/",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
+    },
+    {
       "modelo": "NMAX Connected",
       "cilindraje": "155cc",
       "categoria": "Scooter",
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-17"
+    },
+    {
+      "modelo": "R15v4",
+      "cilindraje": "155cc",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/yzfr15v4/26805/",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "YZF-R15 V4",
@@ -449,6 +473,14 @@
       "visto_por_ultima_vez": "2026-11-17"
     },
     {
+      "modelo": "TRACER 9 GT",
+      "cilindraje": "890cc",
+      "url_fuente": "https://www.incolmotos-yamaha.com.co/vehiculo/tracer9-gt/7412/",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
+    },
+    {
       "modelo": "MT-10",
       "cilindraje": "998cc",
       "categoria": "Hyper Naked",
@@ -481,7 +513,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-es/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Boxer CT100 ES Boxer Racing",
@@ -490,7 +522,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-es-boxer-racing/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Boxer CT100 KS",
@@ -499,7 +531,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Boxer CT100 KS Boxer Racing",
@@ -508,16 +540,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ks-boxer-racing/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "Boxer CT125 Sport",
-      "cilindraje": "124cc",
-      "categoria": "Boxer",
-      "url_fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct-125/",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Discover 125 SPORT",
@@ -526,7 +549,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/discover/discover-125-sport/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar N125 Carburada",
@@ -535,7 +558,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-n125-carburada/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar N125 FI",
@@ -544,7 +567,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-n125-fi/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar NS 125",
@@ -553,7 +576,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-ns-125/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Boxer 150X",
@@ -562,7 +585,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/boxer/boxer-150x/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar P150",
@@ -571,7 +594,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-p150/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar NS 160 Fi ABS",
@@ -580,7 +603,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-ns-160-fi-abs-2027/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar N160 Pro",
@@ -589,7 +612,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-n160-pro/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar NS200 FI ABS DC",
@@ -598,7 +621,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-ns200-fi-abs/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar NS200 FI ABS SC",
@@ -607,7 +630,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-ns200-fi-abs-sc/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar RS 200 FI ABS",
@@ -616,7 +639,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Dominar 400 Touring",
@@ -625,7 +648,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/dominar/dominar-400-touring/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Pulsar NS400Z",
@@ -634,7 +657,7 @@
       "url_fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-ns400z/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Boxer CT 100 ES",
@@ -675,6 +698,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-17"
+    },
+    {
+      "modelo": "Boxer CT125 Sport",
+      "cilindraje": "124cc",
+      "categoria": "Boxer",
+      "url_fuente": "https://grupouma.com/colombia/motos/boxer/boxer-ct-125/",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "Discover 125 ST-R",
@@ -1106,7 +1138,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/automaticas/address-nm",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "AX4 ABS",
@@ -1115,7 +1147,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/ax4-abs",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "VIVA FI ABS",
@@ -1124,7 +1156,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/semiautomaticas/viva-fi-abs",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "AVENIS",
@@ -1133,7 +1165,16 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/automaticas/avenis",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "BURGMAN STREET 125",
+      "cilindraje": "124cc",
+      "categoria": "Automaticas",
+      "url_fuente": "https://suzuki.com.co/motocicletas/automaticas/burgman-street-125",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GN 125 ABS",
@@ -1142,7 +1183,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/gn-125-abs",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-R150 ABS",
@@ -1151,7 +1192,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/gsx-r150-abs",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-S150 ABS",
@@ -1160,7 +1201,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/gsx-s150-abs",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "BURGMAN 15",
@@ -1169,7 +1210,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/automaticas/burgman-15",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "DR 150 ABS",
@@ -1178,7 +1219,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/enduro/dr-150-abs",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GIXXER FI 150 ABS",
@@ -1187,7 +1228,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/gixxer-fi-150-abs",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GIXXER SF FI 150 ABS",
@@ -1196,7 +1237,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/gixxer-sf-fi-150-abs",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "DR 160X",
@@ -1205,7 +1246,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/enduro/dr-160x",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GN 160",
@@ -1214,7 +1255,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/gn-160",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "V-STROM 160",
@@ -1223,7 +1264,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/aventura/v-strom-160",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GIXXER 250",
@@ -1232,7 +1273,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/gixxer-250",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GIXXER SF 250",
@@ -1241,7 +1282,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/sport/gixxer-sf-250",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "V-STROM 250 SX",
@@ -1250,7 +1291,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/aventura/v-strom-250-sx",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "DR-Z4S",
@@ -1259,7 +1300,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/enduro/dr-z4s",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "DR-Z4SM",
@@ -1268,7 +1309,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/dr-z4sm",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "SV-7GX",
@@ -1277,7 +1318,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/sv-7gx",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-8R",
@@ -1286,7 +1327,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/gsx-8r",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-8S",
@@ -1295,7 +1336,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/gsx-8s",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-8T",
@@ -1304,7 +1345,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/gsx-8t",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-8TT",
@@ -1313,7 +1354,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/gsx-8tt",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "V-STROM 800 DE",
@@ -1322,7 +1363,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/aventura/v-strom-800-de",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "V-STROM 800 DE TRAVEL",
@@ -1331,7 +1372,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/v-strom/v-strom-800-de-travel",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-S1000",
@@ -1340,7 +1381,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/gsx-s1000",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-S1000GX",
@@ -1349,7 +1390,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/gsx-s1000gx",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "GSX-R 1000R",
@@ -1358,7 +1399,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/gsx-r-1000r",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "V-STROM 1050 DE",
@@ -1367,7 +1408,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/aventura/v-strom-1050-de",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "HAYABUSA",
@@ -1376,7 +1417,7 @@
       "url_fuente": "https://suzuki.com.co/motocicletas/alto-cilindraje/hayabusa",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Address 115 FI",
@@ -1396,14 +1437,6 @@
     },
     {
       "modelo": "Avenis 125",
-      "cilindraje": "124cc",
-      "categoria": "Scooter",
-      "tiene_ficha": false,
-      "vigente": false,
-      "visto_por_ultima_vez": "2026-11-18"
-    },
-    {
-      "modelo": "Burgman Street 125",
       "cilindraje": "124cc",
       "categoria": "Scooter",
       "tiene_ficha": false,
@@ -1531,7 +1564,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/CB-100",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Biz 110",
@@ -1540,16 +1573,16 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/biz",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
-      "modelo": "CRF 110F Modelo 2026",
+      "modelo": "CRF 110F Modelo 2027",
       "cilindraje": "109cc",
       "categoria": "Enduro y motocross",
       "url_fuente": "https://motos.honda.com.co/motos-honda/enduro-motocross/CRF-110F",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "DIO LED DLX 2027",
@@ -1558,7 +1591,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/DIO-LED-DLX",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NAVI 2027",
@@ -1567,7 +1600,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/NAVI/moto-navi",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NAVI ADVENTURE 2027",
@@ -1576,7 +1609,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/NAVI/NAVI-ADVENTURE",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NAVI MIX 2027",
@@ -1585,7 +1618,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/NAVI/navi-mix",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "WAVE 110S 2027",
@@ -1594,7 +1627,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/WAVE-110S",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 125 Hornet 2027",
@@ -1603,7 +1636,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125-Hornet",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 125F DLX 2027",
@@ -1612,7 +1645,16 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-DLX-20",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "CB 125F MAX II",
+      "cilindraje": "124cc",
+      "categoria": "Sport",
+      "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/cb125f-maxii",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 125F STD 2027",
@@ -1621,7 +1663,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/CB-125F-STD-20",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "XR 150L 2.0 2027",
@@ -1630,7 +1672,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-150L-20",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "PCX 160 ABS 2027",
@@ -1639,7 +1681,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/PCX-160-2026",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "X-Blade 160 2027",
@@ -1648,7 +1690,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/XBLADE-160",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 190R 2.0 2027",
@@ -1657,7 +1699,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/CB-190-R-20",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NX 190 2027",
@@ -1666,7 +1708,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/NX-190",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "XR 190L 2.0 2027",
@@ -1675,7 +1717,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-190L-20",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CRF 250R Modelo 2026",
@@ -1684,16 +1726,16 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/enduro-motocross/CRF-250R",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
-      "modelo": "CRF 250RX Modelo 2026",
+      "modelo": "CRF 250RX Modelo 2027",
       "cilindraje": "249cc",
       "categoria": "Enduro y motocross",
       "url_fuente": "https://motos.honda.com.co/motos-honda/enduro-motocross/CRF-250RX",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 300F 2027",
@@ -1702,7 +1744,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/CB-300F",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CRF 300F Modelo 2026",
@@ -1711,7 +1753,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/enduro-motocross/CRF-300F",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "XR 300L 2027",
@@ -1720,7 +1762,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/todo-terreno/XR-300-tornado",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "XRE 300 SAHARA DLX Modelo 2026",
@@ -1729,7 +1771,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-dlx",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "XRE 300 SAHARA STD Modelo 2026",
@@ -1738,16 +1780,16 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/todo-terreno/xre-300-sahara-std",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
-      "modelo": "ADV 350 Modelo 2026",
+      "modelo": "ADV 350 Modelo 2027",
       "cilindraje": "330cc",
       "categoria": "Scooter y semiautomática",
       "url_fuente": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/adv-350",
-      "tiene_ficha": true,
+      "tiene_ficha": false,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 350D Modelo 2026",
@@ -1756,7 +1798,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/scrambler/CB-350D",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CRF 450R Modelo 2026",
@@ -1765,7 +1807,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/enduro-motocross/450-R",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CMX 500 Rebel 2025",
@@ -1774,7 +1816,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/custom/CMX-500",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NX 500 E-Clutch",
@@ -1783,7 +1825,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/nx-500-eclutch",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NX 500 STD",
@@ -1792,7 +1834,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/nx-500-std",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 650R E-clutch Modelo 2026",
@@ -1801,7 +1843,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/CB-650-R",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CBR 650R Modelo 2026",
@@ -1810,7 +1852,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/super-sport/CBR-650R",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NC 750XD Modelo 2026",
@@ -1819,7 +1861,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/NC-750XD",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "X-ADV Modelo 2026",
@@ -1828,7 +1870,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/x-adv",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Transalp E-clutch modelo 2026",
@@ -1837,7 +1879,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/transalp-eclutch",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Transalp Modelo 2025",
@@ -1846,7 +1888,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/transalp",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 1000R Modelo 2025",
@@ -1855,7 +1897,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/motos-sport/CB-1000R",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CBR 1000 RRR Modelo 2025",
@@ -1864,7 +1906,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/super-sport/CBR-1000-RRR",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "AFRICA TWIN CRF 1100 ADVENTURE SPORTS DCT SE Modelo 2026",
@@ -1873,7 +1915,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/AFRICA-TWIN-ADVENTURE-SPORTS-SE",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "AFRICA TWIN CRF 1100L DCT Modelo 2026",
@@ -1882,7 +1924,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/AFRICA-TWIN-CRF-1100-LD",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "AFRICA TWIN CRF 1100L Modelo 2026",
@@ -1891,7 +1933,7 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/aventura/AFRICA-TWIN-CRF-1100L",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NT 1100 Modelo 2025",
@@ -1900,16 +1942,16 @@
       "url_fuente": "https://motos.honda.com.co/motos-honda/touring/NT-1100",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
-      "modelo": "GOLDWING Modelo 2025 Edicion 50 años",
+      "modelo": "GOLDWING Modelo 2026",
       "cilindraje": "1833cc",
       "categoria": "Touring",
       "url_fuente": "https://motos.honda.com.co/motos-honda/touring/GOLDWING",
-      "tiene_ficha": true,
+      "tiene_ficha": false,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CB 100",
@@ -1918,6 +1960,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-17"
+    },
+    {
+      "modelo": "CRF 110F Modelo 2026",
+      "cilindraje": "109cc",
+      "categoria": "Enduro y motocross",
+      "url_fuente": "https://motos.honda.com.co/motos-honda/enduro-motocross/CRF-110F",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "Dio 110",
@@ -2009,6 +2060,15 @@
       "visto_por_ultima_vez": "2026-11-17"
     },
     {
+      "modelo": "CRF 250RX Modelo 2026",
+      "cilindraje": "249cc",
+      "categoria": "Enduro y motocross",
+      "url_fuente": "https://motos.honda.com.co/motos-honda/enduro-motocross/CRF-250RX",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
+    },
+    {
       "modelo": "XR 250 Tornado",
       "cilindraje": "249cc",
       "categoria": "Doble Propósito",
@@ -2047,6 +2107,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-17"
+    },
+    {
+      "modelo": "ADV 350 Modelo 2026",
+      "cilindraje": "330cc",
+      "categoria": "Scooter y semiautomática",
+      "url_fuente": "https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/adv-350",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "CB 500F",
@@ -2111,6 +2180,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-17"
+    },
+    {
+      "modelo": "GOLDWING Modelo 2025 Edicion 50 años",
+      "cilindraje": "1833cc",
+      "categoria": "Touring",
+      "url_fuente": "https://motos.honda.com.co/motos-honda/touring/GOLDWING",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     }
   ],
   "KTM": [
@@ -2121,7 +2199,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-50-sx-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "50 SX FACTORY EDITION",
@@ -2130,7 +2208,25 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-50-sx-factory-edition-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "50 SX",
+      "cilindraje": "50cc",
+      "categoria": "Mini",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-50-sx-2027/p",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "65 SX",
+      "cilindraje": "65cc",
+      "categoria": "Mini",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-65-sx-2027/p",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "85 SX 17/14",
@@ -2139,7 +2235,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-85-sx-17-14-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "85 SX 19/16",
@@ -2148,7 +2244,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-85-sx-19-16-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "125 XC-W",
@@ -2157,7 +2253,16 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-125-xc-w-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "125 SX",
+      "cilindraje": "125cc",
+      "categoria": "Mx",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-125-sx-2027/p",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "200 DUKE",
@@ -2166,7 +2271,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-200-duke-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "250 DUKE",
@@ -2175,7 +2280,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-250-duke-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "250 EXC-F",
@@ -2184,7 +2289,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-250-exc-f-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "250 EXC-F SIX DAYS",
@@ -2193,7 +2298,16 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-250-exc-f-six-days-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "250 SX-F FACTORY EDITION",
+      "cilindraje": "249cc",
+      "categoria": "Mx",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-250-sx-f-factory-edition-2027/p",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "250 XC-W",
@@ -2202,7 +2316,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-250-xc-w-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "250 SX-F",
@@ -2211,7 +2325,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-250-sx-f-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "300 EXC",
@@ -2220,7 +2334,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-300-exc-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "300 EXC HARDENDURO",
@@ -2229,7 +2343,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-300-exc-hardenduro-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "300 EXC SIX DAYS",
@@ -2238,7 +2352,16 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-300-exc-six-days-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "350 EXC-F SIX DAYS",
+      "cilindraje": "349cc",
+      "categoria": "Enduro",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-350-exc-f-six-days-2027/p",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "350 EXC-F",
@@ -2247,16 +2370,25 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-350-exc-f-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "390 DUKE",
+      "cilindraje": "398cc",
+      "categoria": "Naked",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-390-duke-2027/p",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "390 ADVENTURE R",
       "cilindraje": "399cc",
       "categoria": "Travel",
-      "url_fuente": "https://www.autocolombiana.com.co/ktm-390-adventure-r-2026/p",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-390-adventure-r-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "390 ADVENTURE X",
@@ -2265,7 +2397,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-390-adventure-x-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "390 ENDURO R",
@@ -2274,7 +2406,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-390-enduro-r-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "390 SMC R",
@@ -2283,7 +2415,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-390-smc-r-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "450 SMR",
@@ -2292,7 +2424,16 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-450-smr-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
+    },
+    {
+      "modelo": "450 SX-F FACTORY EDITION",
+      "cilindraje": "449cc",
+      "categoria": "Mx",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-450-sx-f-factory-edition-2027/p",
+      "tiene_ficha": true,
+      "vigente": true,
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "ADVENTURE MID 690 RALLY",
@@ -2301,7 +2442,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-adventure-mid-690-rally-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "690 ENDURO R",
@@ -2310,7 +2451,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-dual-purpose-690-enduro-r-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "690 SMC R",
@@ -2319,7 +2460,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-super690-smc-r-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "890 ADVENTURE R",
@@ -2328,7 +2469,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-adventure-mid-890-adventure-r-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "890 SMT",
@@ -2337,7 +2478,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-890-smt-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "990 DUKE",
@@ -2346,7 +2487,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-naked-mid-990-duke-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "990 DUKE R",
@@ -2355,7 +2496,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-naked-mid-990-duke-r-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "990 RC R",
@@ -2364,7 +2505,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-sportbike-990-rc-r-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "1390 SUPER ADVENTURE R",
@@ -2373,7 +2514,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-adventure-big-1390-super-adventure-r-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "1390 SUPER ADVENTURE S",
@@ -2382,7 +2523,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-adventure-big-1390-super-adventure-s-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "1390 SUPER ADVENTURE S EVO",
@@ -2391,7 +2532,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-adventure-big-1390-super-adventure-s-evo-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "1390 SUPER DUKE R",
@@ -2400,16 +2541,16 @@
       "url_fuente": "https://www.autocolombiana.com.co/ktm-naked-big-1390-super-duke-r-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "1390 SUPER DUKE R EVO",
       "cilindraje": "1350cc",
       "categoria": "Naked",
-      "url_fuente": "https://www.autocolombiana.com.co/ktm-naked-big-1390-super-duke-r-evo-2026/p",
+      "url_fuente": "https://www.autocolombiana.com.co/ktm-1390-super-duke-r-evo-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Duke 200",
@@ -2524,7 +2665,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-sport-100-els/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "SPORT 100 KLS",
@@ -2533,7 +2674,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-sport-100-kls/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "DAZZ 110",
@@ -2542,7 +2683,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-dazz-110/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NEO NX 110",
@@ -2551,7 +2692,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-neo-nx-110/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NEO NX 110 EDICION ESPECIAL",
@@ -2560,7 +2701,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-neo-nx-110-edicion-especial/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "SPORT 110 FI",
@@ -2569,7 +2710,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-sport-110-fi/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NEO NX 125 FI",
@@ -2578,7 +2719,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-neo-nx-125-fi/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NTORQ 125 XCONNECT",
@@ -2587,7 +2728,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-ntorq-xconnect-125/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NTORQ 125 XCONNECT FI",
@@ -2596,7 +2737,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-ntorq-125-xconnect-fi/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "RAIDER 125",
@@ -2605,7 +2746,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-raider-125/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "RAIDER 125 FI",
@@ -2614,7 +2755,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-raider-125-fi/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "RAIDER 125 RACING",
@@ -2623,7 +2764,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-raider-125-racing/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE 160 CARBURADA ABS",
@@ -2632,7 +2773,7 @@
       "url_fuente": "https://www.auteco.com.co/apache-rtr-160-4v-xconnect-abs/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE 160 FI ABS EDICIÓN ESPECIAL",
@@ -2641,7 +2782,7 @@
       "url_fuente": "https://www.auteco.com.co/apache-160-fi-abs-edicion-especial-1/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE 160 FI NG",
@@ -2650,7 +2791,7 @@
       "url_fuente": "https://www.auteco.com.co/apache-160-fi-ng/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE RTR 160 4V XC FI",
@@ -2659,7 +2800,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-apache-rtr-160-4v-fi/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE RTR 160 4V XC FI RACING",
@@ -2668,7 +2809,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-apache-160-4v-xc-fi-racing/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE 200 CARBURADA ABS",
@@ -2677,7 +2818,7 @@
       "url_fuente": "https://www.auteco.com.co/apache-rtr-200-4v-xconnect-abs-1/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE 200 FI EDICIÓN ESPECIAL",
@@ -2686,7 +2827,7 @@
       "url_fuente": "https://www.auteco.com.co/apache-200-fi-abs-edicion-especial-1/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE 200 FI NG",
@@ -2695,7 +2836,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-apache-200-fi-ng/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE RTR 200 4V XC FI ABS",
@@ -2704,7 +2845,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-apache-200-4v-xc-fi-abs/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "RONIN 225 TD",
@@ -2713,7 +2854,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-ronin-225-td/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE RTR 310",
@@ -2722,7 +2863,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-apache-rtr-310/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "APACHE RTR 310 PRM",
@@ -2731,7 +2872,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-tvs-apache-rtr-310-prm/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Ntorq 125 Race Edition",
@@ -2798,7 +2939,7 @@
       "url_fuente": "https://heromotos.com.co/trabajo/eco-100/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Eco Deluxe",
@@ -2807,7 +2948,7 @@
       "url_fuente": "https://heromotos.com.co/trabajo/eco-deluxe/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Eco Deluxe Clásica",
@@ -2816,7 +2957,7 @@
       "url_fuente": "https://heromotos.com.co/trabajo/eco-deluxe-clasica/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Eco T",
@@ -2825,7 +2966,7 @@
       "url_fuente": "https://heromotos.com.co/trabajo/eco-t/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Splendor Xpro",
@@ -2834,7 +2975,7 @@
       "url_fuente": "https://heromotos.com.co/trabajo/splendor-xpro/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Xoom 110",
@@ -2843,7 +2984,7 @@
       "url_fuente": "https://heromotos.com.co/scooter/xoom-110/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Hunk 125R",
@@ -2852,7 +2993,7 @@
       "url_fuente": "https://heromotos.com.co/urbanas/hunk-125r/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Ignitor 5s",
@@ -2861,7 +3002,7 @@
       "url_fuente": "https://heromotos.com.co/trabajo/ignitor-5s/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Ignitor Xtech",
@@ -2870,7 +3011,7 @@
       "url_fuente": "https://heromotos.com.co/trabajo/ignitor-xtech/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Xoom 125",
@@ -2879,7 +3020,7 @@
       "url_fuente": "https://heromotos.com.co/scooter/xoom-125/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Hunk 150 XT",
@@ -2888,7 +3029,7 @@
       "url_fuente": "https://heromotos.com.co/urbanas/hunk-150-xt/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Hunk 160R",
@@ -2897,7 +3038,7 @@
       "url_fuente": "https://heromotos.com.co/urbanas/hunk-160r/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Hunk 160R 4V",
@@ -2906,7 +3047,7 @@
       "url_fuente": "https://heromotos.com.co/urbanas/hunk-160r-4v/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Xpulse 200 4V",
@@ -2915,7 +3056,7 @@
       "url_fuente": "https://heromotos.com.co/doble-proposito/xpulse-200-4v/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Xpulse 200 Pro 2.0",
@@ -2924,7 +3065,7 @@
       "url_fuente": "https://heromotos.com.co/doble-proposito/xpulse-200-pro-2-0/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Xpulse Rally",
@@ -2933,7 +3074,7 @@
       "url_fuente": "https://heromotos.com.co/doble-proposito/xpulse-rally/",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Dash 125 FI",
@@ -3000,16 +3141,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-one-mp-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "COMBAT 100 TRAKKU",
-      "cilindraje": "99cc",
-      "categoria": "Motos de Trabajo y Transporte",
-      "url_fuente": "https://www.auteco.com.co/moto-victory-combat-100-trakku/p",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "ADVANCE R 125 TRAKKU",
@@ -3018,7 +3150,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-advance-r-125-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX 125 MOBIL TRAKKU",
@@ -3027,7 +3159,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-125-mobil-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX 125 S MOBIL TRAKKU",
@@ -3036,7 +3168,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-125-s-mobil-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX 125 S TRAKKU",
@@ -3045,7 +3177,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-125-s-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX 125 TRAKKU",
@@ -3054,7 +3186,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-125-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NEW LIFE TRAKKU",
@@ -3063,7 +3195,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-new-life-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NITRO 125 TRAKKU",
@@ -3072,16 +3204,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-nitro-125-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "SWITCH 125 TRAKKU",
-      "cilindraje": "124cc",
-      "categoria": "Motos de Trabajo y Transporte",
-      "url_fuente": "https://www.auteco.com.co/moto-victory-switch-125-trakku/p",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "X1 FI 125 TRAKKU",
@@ -3090,7 +3213,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-x1-fi-125-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "BET ABS TRAKKU",
@@ -3099,7 +3222,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-bet-abs-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX 150 MOBIL TRAKKU",
@@ -3108,7 +3231,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-150-mobil-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX 150 TRAKKU",
@@ -3117,7 +3240,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-150-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "VENOM 14 TRAKKU",
@@ -3126,7 +3249,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-venom-14-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "BET ADV TRAKKU",
@@ -3135,7 +3258,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-bet-adv-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX 200 MOBIL TRAKKU",
@@ -3144,7 +3267,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-200-mobil-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX 200 TRAKKU",
@@ -3153,7 +3276,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-200-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX ARIZONA MOBIL TRAKKU",
@@ -3162,7 +3285,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-arizona-mobil-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "MRX ARIZONA TRAKKU",
@@ -3171,16 +3294,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-arizona-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "MRX ARIZONA XPLORE TRAKKU",
-      "cilindraje": "199cc",
-      "categoria": "Motos Todo Terreno",
-      "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-arizona-xplore-trakku/p",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "VENOM 18 TRAKKU",
@@ -3189,16 +3303,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-victory-venom-18-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "VENOM 250S TRAKKU",
-      "cilindraje": "250cc",
-      "categoria": "Motos Deportivas",
-      "url_fuente": "https://www.auteco.com.co/moto-victory-venom-250s-trakku/p",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "One ST 100",
@@ -3207,6 +3312,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-18"
+    },
+    {
+      "modelo": "COMBAT 100 TRAKKU",
+      "cilindraje": "99cc",
+      "categoria": "Motos de Trabajo y Transporte",
+      "url_fuente": "https://www.auteco.com.co/moto-victory-combat-100-trakku/p",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "Shock 115",
@@ -3247,6 +3361,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-18"
+    },
+    {
+      "modelo": "SWITCH 125 TRAKKU",
+      "cilindraje": "124cc",
+      "categoria": "Motos de Trabajo y Transporte",
+      "url_fuente": "https://www.auteco.com.co/moto-victory-switch-125-trakku/p",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "ZS 125",
@@ -3329,6 +3452,15 @@
       "visto_por_ultima_vez": "2026-11-18"
     },
     {
+      "modelo": "MRX ARIZONA XPLORE TRAKKU",
+      "cilindraje": "199cc",
+      "categoria": "Motos Todo Terreno",
+      "url_fuente": "https://www.auteco.com.co/moto-victory-mrx-arizona-xplore-trakku/p",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
+    },
+    {
       "modelo": "Bomber 250",
       "cilindraje": "249cc",
       "categoria": "Café Racer / Clásica",
@@ -3343,6 +3475,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-18"
+    },
+    {
+      "modelo": "VENOM 250S TRAKKU",
+      "cilindraje": "250cc",
+      "categoria": "Motos Deportivas",
+      "url_fuente": "https://www.auteco.com.co/moto-victory-venom-250s-trakku/p",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "Venom 400",
@@ -3361,7 +3502,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-kx-85/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "KX 112",
@@ -3370,7 +3511,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-kx-112/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "KLX140 RL",
@@ -3379,7 +3520,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-klx140-rl/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "KLX 300 R",
@@ -3388,7 +3529,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-klx-300-r/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "VERSYS 300 ABS",
@@ -3397,7 +3538,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-kawasaki-versys-300-abs/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NINJA ZX-4RR",
@@ -3406,7 +3547,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-ninja-zx-4rr/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "KLE 500",
@@ -3415,7 +3556,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-kle-500/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "KLE 500 SE",
@@ -3424,7 +3565,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-kle500-se/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NINJA 500",
@@ -3433,7 +3574,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-ninja-500/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Z500",
@@ -3442,7 +3583,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-z500/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NINJA ZX-6R",
@@ -3451,7 +3592,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-ninja-zx-6r/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "VERSYS 650",
@@ -3460,7 +3601,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-kawasaki-versys-650/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Z900",
@@ -3469,7 +3610,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-z900/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Z900 RS",
@@ -3478,7 +3619,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-z900-rs/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Z900 RS SE",
@@ -3487,7 +3628,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-z900-rs-se/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Z1100",
@@ -3496,7 +3637,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-z1100/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Z1100 SE",
@@ -3505,7 +3646,7 @@
       "url_fuente": "https://www.auteco.com.co/kawasaki-z1100-se/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "KLX 150",
@@ -3769,16 +3910,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-benelli-tnt-25n/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "TRK 251",
-      "cilindraje": "249cc",
-      "categoria": "Motos Alta Gama",
-      "url_fuente": "https://www.auteco.com.co/moto-benelli-trk-251/p",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "LEONCINO 500 TRAIL",
@@ -3787,7 +3919,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-benelli-leoncino-500-trail/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TRK 502",
@@ -3796,16 +3928,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-benelli-trk-502/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "TRK 502 X",
-      "cilindraje": "500cc",
-      "categoria": "Motos Alta Gama",
-      "url_fuente": "https://www.auteco.com.co/moto-benelli-trk-502-x/p",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "LEONCINO 800",
@@ -3814,7 +3937,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-benelli-leoncino-800/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "LEONCINO 800 TRAIL",
@@ -3823,7 +3946,7 @@
       "url_fuente": "https://www.auteco.com.co/moto-benelli-leoncino-800-trail/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TNT 135",
@@ -3858,6 +3981,15 @@
       "visto_por_ultima_vez": "2026-11-18"
     },
     {
+      "modelo": "TRK 251",
+      "cilindraje": "249cc",
+      "categoria": "Motos Alta Gama",
+      "url_fuente": "https://www.auteco.com.co/moto-benelli-trk-251/p",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
+    },
+    {
       "modelo": "BN 302S",
       "cilindraje": "300cc",
       "categoria": "Naked",
@@ -3880,6 +4012,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-18"
+    },
+    {
+      "modelo": "TRK 502 X",
+      "cilindraje": "500cc",
+      "categoria": "Motos Alta Gama",
+      "url_fuente": "https://www.auteco.com.co/moto-benelli-trk-502-x/p",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "TRK 502X",
@@ -3914,7 +4055,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-tc-50-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TC 65",
@@ -3923,7 +4064,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-tc-65-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TC 85 17/14",
@@ -3932,7 +4073,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-tc-85-17-14-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TC 85 19/16",
@@ -3941,7 +4082,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-tc-85-19-16-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TE 125",
@@ -3950,7 +4091,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-te-125-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "FE 250",
@@ -3959,7 +4100,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-fe-250-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "SVARTPILEN 250",
@@ -3968,7 +4109,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-svartpilen-250-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "FC 250",
@@ -3977,7 +4118,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-fc-250-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TE 250",
@@ -3986,7 +4127,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-te-250-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TE 300",
@@ -3995,7 +4136,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-te-300-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "TE 300 PRO",
@@ -4004,7 +4145,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-te-300-pro-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "FE 350",
@@ -4013,7 +4154,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-fe-350-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "FE 350 PRO",
@@ -4022,7 +4163,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-fe-350-pro-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "FE 350",
@@ -4031,7 +4172,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-fe-350-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "FS 450",
@@ -4040,7 +4181,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-fs-450-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "701 ENDURO",
@@ -4049,7 +4190,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-701-enduro-2026-/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "701 SUPERMOTO",
@@ -4058,7 +4199,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-701-supermoto-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "SVARTPILEN 801",
@@ -4067,7 +4208,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-svartpilen-801-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "VITPILEN 801",
@@ -4076,7 +4217,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-vitpilen-801-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NORDEN 901",
@@ -4085,7 +4226,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-norden-901-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "NORDEN 901 EXPEDITION",
@@ -4094,7 +4235,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/husqvarna-norden-901-expedition-2026/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Svartpilen 200",
@@ -4144,7 +4285,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/cflite-250dual-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CFLITE 250NK",
@@ -4152,7 +4293,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/cflite-250nk-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "CFLITE 250SR",
@@ -4160,7 +4301,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/cflite-250sr-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "300NK",
@@ -4168,7 +4309,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/300nk-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "300SR",
@@ -4176,15 +4317,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/300sr-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
-      "modelo": "450CLC BOBBER",
-      "cilindraje": "449cc",
-      "url_fuente": "https://www.autocolombiana.com.co/450clc-bobber-2026-1/p",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "450MT RALLY",
@@ -4192,7 +4325,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/450mt-rally-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "450MT SPORT",
@@ -4200,7 +4333,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/450mt-sport-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "450NK",
@@ -4208,7 +4341,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/450nk-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "450SR",
@@ -4216,7 +4349,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/450sr-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "675NK",
@@ -4224,7 +4357,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/675nk-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "675SR-R",
@@ -4232,7 +4365,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/675sr-r-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "700MT",
@@ -4240,7 +4373,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/700mt-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "800 MT ES",
@@ -4248,7 +4381,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/800-mt-es-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "800 MT-X",
@@ -4256,7 +4389,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/800mt-x-2026-1/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "800MT-X",
@@ -4264,7 +4397,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/800mt-x-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "800NK HIGH",
@@ -4272,7 +4405,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/800nk-high-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "1000MT-X",
@@ -4280,7 +4413,7 @@
       "url_fuente": "https://www.autocolombiana.com.co/1000mt-x-2027/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "250 NK",
@@ -4337,6 +4470,14 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-18"
+    },
+    {
+      "modelo": "450CLC BOBBER",
+      "cilindraje": "449cc",
+      "url_fuente": "https://www.autocolombiana.com.co/450clc-bobber-2026-1/p",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "650 MT",
@@ -4528,22 +4669,13 @@
   ],
   "Kymco": [
     {
-      "modelo": "AGILITY FUSION",
-      "cilindraje": "124cc",
-      "categoria": "Motos Automáticas o Scooter",
-      "url_fuente": "https://www.auteco.com.co/moto-kymco-agility-fusion/p",
-      "tiene_ficha": true,
-      "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
-    },
-    {
       "modelo": "AGILITY FUSION TRAKKU",
       "cilindraje": "124cc",
       "categoria": "Motos Automáticas o Scooter",
       "url_fuente": "https://www.auteco.com.co/moto-kymco-agility-fusion-trakku/p",
       "tiene_ficha": true,
       "vigente": true,
-      "visto_por_ultima_vez": "2026-11-23"
+      "visto_por_ultima_vez": "2027-01-01"
     },
     {
       "modelo": "Agility 125 Digital 3.0",
@@ -4552,6 +4684,15 @@
       "tiene_ficha": false,
       "vigente": false,
       "visto_por_ultima_vez": "2026-11-18"
+    },
+    {
+      "modelo": "AGILITY FUSION",
+      "cilindraje": "124cc",
+      "categoria": "Motos Automáticas o Scooter",
+      "url_fuente": "https://www.auteco.com.co/moto-kymco-agility-fusion/p",
+      "tiene_ficha": true,
+      "vigente": false,
+      "visto_por_ultima_vez": "2026-11-23"
     },
     {
       "modelo": "Agility Go 125",

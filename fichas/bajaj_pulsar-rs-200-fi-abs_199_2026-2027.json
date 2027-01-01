@@ -1,0 +1,285 @@
+{
+  "marca": "Bajaj",
+  "modelo": "Pulsar RS 200 FI ABS",
+  "cilindraje_cc": 199,
+  "anio_desde": 2026,
+  "anio_hasta": 2027,
+  "anio_origen": "deteccion",
+  "ficha_tecnica": {
+    "tipo_motor": {
+      "texto_original": "4 Tiempos, Monocilíndrico, SOHC, DTSi, 4 Válvulas",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "cilindraje": {
+      "texto_original": "199.5 CC",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18",
+      "valor_normalizado": "199 cc"
+    },
+    "torque_maximo": {
+      "texto_original": "18.6 N.m @ 8000 rpm",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "tipo_transmision": {
+      "texto_original": "6 Velocidades",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "alimentacion": {
+      "texto_original": "Inyección Electrónica",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "arranque": {
+      "texto_original": "Eléctrico",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "suspension_delantera": {
+      "texto_original": "Hidráulica, Telescópica Vertical 120 mm recorrido",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "freno_delantero": {
+      "texto_original": "ABS, Disco de 320 mm",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "llanta_delantera": {
+      "texto_original": "100/80-17 , 52P Tubeless",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "suspension_trasera": {
+      "texto_original": "Mono Suspensión con Nitrox, 110 mm recorrido",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "freno_trasero": {
+      "texto_original": "ABS, Disco de 230 mm",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "llanta_trasera": {
+      "texto_original": "130/70-17 , 61P Tubeless",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "distancia_ejes": {
+      "texto_original": "1345 mm",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "peso": {
+      "texto_original": "164 Kg",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    },
+    "capacidad_tanque": {
+      "texto_original": "13 L",
+      "fuente": "https://grupouma.com/colombia/motos/pulsar/pulsar-rs-200/",
+      "capturado": "2026-11-18"
+    }
+  },
+  "url_manual": "https://grupouma.com/colombia/wp-content/uploads/sites/2/2022/06/MU-Pulsar-RS200-FI-2022.2.pdf",
+  "verificacion": {
+    "metodo": "extraccion determinista v1",
+    "fecha": "2027-01-01"
+  },
+  "plan_mantenimiento": {
+    "fuente": {
+      "url": "https://grupouma.com/colombia/wp-content/uploads/sites/2/2022/06/MU-Pulsar-RS200-FI-2022.2.pdf",
+      "sha256": "0d499e3d8a908bea6b1cb09a261a4026d190d8d19bd826dc47113a996d019f17",
+      "pagina": 40,
+      "titulo": "Manual oficial Bajaj Pulsar RS 200 FI ABS"
+    },
+    "tareas": [
+      {
+        "componente": "Aceite",
+        "accion": "Cambiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Filtro Aceite",
+        "accion": "Cambiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Filtro Tamiz (CEDAZO)",
+        "accion": "Limpiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Bujía",
+        "accion": "Cambiar",
+        "intervalo_km": 40000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Filtro de Aire",
+        "accion": "Cambiar",
+        "intervalo_km": 20000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Filtro de Combustible",
+        "accion": "Cambiar",
+        "intervalo_km": 20000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Manguera de Combustible",
+        "accion": "Cambiar",
+        "intervalo_km": 25000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Ajuste Válvulas",
+        "accion": "Revisar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Cadena",
+        "accion": "Revisar, Limpiar, Lubricar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Respirador Motor",
+        "accion": "Limpiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Interruptor Freno",
+        "accion": "Revisar y Limpiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Holgura Acelerador / Embrague",
+        "accion": "Revisar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Holgura Pedal Freno",
+        "accion": "Revisar y Ajustar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Pastillas de Frenos",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Cunas Dirección",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Llantas",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Bujes Tijera",
+        "accion": "Revisar y Lubricar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Aceite Suspensión delantera",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Retenes Telescópicos",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Amortiguador Traseros",
+        "accion": "Revisar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Compresión Motor",
+        "accion": "Revisar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Rodamientos Ruedas",
+        "accion": "Revisar, Lubricar y Cambiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Cauchos Porta Sprocket",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Ajuste Tornillos",
+        "accion": "Ajustar y Apretar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Liquido Frenos",
+        "accion": "Revisar, Ajustar y Cambiar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Lubricacion Partes Móviles y limpieza del drenaje del silenciador.",
+        "accion": "Lubricar",
+        "intervalo_km": 5000,
+        "intervalo_meses": null
+      },
+      {
+        "componente": "Aceite de Suspensión delantera",
+        "accion": "Cambiar",
+        "intervalo_km": 15000,
+        "intervalo_meses": null
+      }
+    ]
+  },
+  "datos_servicio": {
+    "viscosidad_aceite": {
+      "valor": "SAE 20W-50",
+      "pagina": 3
+    },
+    "presion_llanta_delantera": {
+      "valor": "25 psi",
+      "pagina": 11
+    },
+    "presion_llanta_trasera": {
+      "valor": "28 psi",
+      "pagina": 11
+    },
+    "holgura_cadena": {
+      "valor": "15-25 mm",
+      "pagina": 29
+    },
+    "capacidad_aceite": {
+      "valor": "1.2 L",
+      "pagina": 30
+    }
+  }
+}

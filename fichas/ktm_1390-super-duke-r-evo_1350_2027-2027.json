@@ -1,0 +1,31 @@
+{
+  "marca": "KTM",
+  "modelo": "1390 SUPER DUKE R EVO",
+  "cilindraje_cc": 1350,
+  "anio_desde": 2027,
+  "anio_hasta": 2027,
+  "anio_origen": "fuente",
+  "ficha_tecnica": {
+    "cilindraje": {
+      "texto_original": "1350 cm³",
+      "fuente": "https://www.autocolombiana.com.co/ktm-1390-super-duke-r-evo-2027/p",
+      "capturado": "2027-01-01",
+      "valor_normalizado": "1350 cc"
+    },
+    "potencia_maxima": {
+      "texto_original": "190 HP",
+      "fuente": "https://www.autocolombiana.com.co/ktm-1390-super-duke-r-evo-2027/p",
+      "capturado": "2027-01-01"
+    },
+    "torque_maximo": {
+      "texto_original": "145 Nm @ 8,000 rpm",
+      "fuente": "https://www.autocolombiana.com.co/ktm-1390-super-duke-r-evo-2027/p",
+      "capturado": "2027-01-01"
+    }
+  },
+  "url_manual": null,
+  "verificacion": {
+    "metodo": "extraccion determinista v1",
+    "fecha": "2027-01-01"
+  }
+}
